@@ -45,6 +45,16 @@
       "icon": null,
       "download_url": "https://quizlock.giroll.de/quizes/quiz_wahrscheinlichkeit_1_de.json",
       "file_size_bytes": 165040000000000
+    },
+    {
+      "id": "Analysis-1",
+      "name": "(unstable) Grundlagen der Analysis",
+      "language": "de",
+      "description": "Dieses Quiz behandelt Grundlagen der Analysis: Logik und Abbildungen, Induktion, reelle und komplexe Zahlen, Folgen und Reihen, Stetigkeit, Differential- und Integralrechnung.",
+      "version": "1",
+      "icon": null,
+      "download_url": "https://quizlock.giroll.de/quizes/quiz_analysis_1_de.json",
+      "file_size_bytes": 39379
     }
   ]
 }
