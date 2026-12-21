@@ -45,8 +45,9 @@ darauf zu stützen. Das Prüfskript meldet sie.
 - `\sum \prod \int \oint \lim \max \min \sup \inf` mit Grenzen
 - Griechische Buchstaben (`\alpha`, `\varepsilon`, `\Omega`, …)
 - Funktionen `\sin \cos \tan \exp \ln \log \det \arg \deg`
-- Relationen, Pfeile, Logik, Mengen: `\le \ge \neq \approx \equiv \sim \to \mapsto \Rightarrow \Leftrightarrow
-  \implies \iff \forall \exists \in \notin \subset \subseteq \cup \cap \emptyset \setminus \land \lor \neg`
+- Relationen, Pfeile, Logik, Mengen: `\le \leq \ge \geq \neq \ne \approx \equiv \sim \ll \gg \to \rightarrow \leftarrow
+  \mapsto \Rightarrow \Leftarrow \Leftrightarrow \implies \iff \forall \exists \in \notin \subset \subseteq
+  \supset \supseteq \cup \cap \emptyset \setminus \land \lor \neg \wedge \vee`
 - `\cdot \times \div \pm \mp \infty \partial \nabla \ldots \cdots \circ`
 - `\left \right` (ohne Mitwachsen), Abstände `\, \; \quad \qquad`, Zeichen `\{ \} \| \% \$`
 

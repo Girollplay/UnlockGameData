@@ -19,15 +19,19 @@ MAX_FORMULA_LENGTH = 300
 MAX_DEPTH = 6
 MAX_FORMULAS_PER_TEXT = 20
 
-# --- Unterstuetzte Befehle (ohne Backslash), gleich der Teilmenge im Entwurf ---
+# --- Unterstuetzte Befehle (ohne Backslash) ---
+# WICHTIG: Diese Liste ist mit MathSymbols.kt (symbols, functions, bigOps, doubleStruck)
+# und den fest verdrahteten Befehlen in MathParser.parseCommand der App synchron zu halten:
+# genau die Befehle, die die App kennt, nichts mehr und nichts weniger.
 BEFEHLE = frozenset("""
 frac dfrac tfrac sqrt sum prod int oint lim max min sup inf overline bar text mathrm mathbb
 alpha beta gamma delta epsilon varepsilon zeta eta theta vartheta iota kappa lambda mu nu xi
 pi varpi rho varrho sigma varsigma tau upsilon phi varphi chi psi omega
 Gamma Delta Theta Lambda Xi Pi Sigma Upsilon Phi Psi Omega
 sin cos tan exp ln log det arg deg
-le ge neq approx equiv sim to mapsto Rightarrow Leftrightarrow implies iff forall exists
-in notin subset subseteq cup cap emptyset setminus land lor neg
+le leq ge geq neq ne approx equiv sim ll gg to rightarrow leftarrow mapsto
+Rightarrow Leftarrow Leftrightarrow implies iff forall exists
+in notin subset subseteq supset supseteq cup cap emptyset setminus land lor neg wedge vee
 cdot times div pm mp infty partial nabla ldots cdots circ
 left right quad qquad
 """.split())
