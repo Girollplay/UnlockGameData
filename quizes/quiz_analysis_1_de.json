@@ -1,0 +1,1226 @@
+[
+  {
+    "answers": [
+      "∀ b ∈ B ∃! a ∈ A: f(a) = b",
+      "∀ x, y ∈ A: x = y ⇒ f(x) = f(y)",
+      "∀ b ∈ B ∃ a ∈ A: f(a) = b",
+      "∃ x ≠ y ∈ A: f(x) = f(y)",
+      "∀ x, y ∈ A: f(x) = f(y) ⇒ x = y"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      4
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Injektiv heißt: Verschiedene Urbilder haben verschiedene Bilder, also folgt aus f(x) = f(y) stets x = y. Die Umkehrung x = y ⇒ f(x) = f(y) gilt für jede Abbildung und sagt nichts aus.",
+    "id": "7418304f-4006-418b-bb09-fbd7a92205f0",
+    "lastAsked": 0,
+    "position": 0,
+    "question": "Wann heißt eine Abbildung f: A → B injektiv?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "8",
+      "2",
+      "0",
+      "6",
+      "9"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      3
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Insgesamt gibt es 2³ = 8 Abbildungen. Nicht surjektiv sind nur die beiden konstanten Abbildungen, also bleiben 8 − 2 = 6.",
+    "id": "6970ebe6-d14d-49df-8909-1d46e43d2638",
+    "lastAsked": 0,
+    "position": 1,
+    "question": "Wie viele surjektive Abbildungen gibt es von einer 3-elementigen in eine 2-elementige Menge?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "f ist surjektiv",
+      "f ist bijektiv",
+      "g ist surjektiv",
+      "f ist injektiv",
+      "g ist injektiv"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      3
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Aus f(x) = f(y) folgt g(f(x)) = g(f(y)) und wegen der Injektivität von g ∘ f dann x = y. Über g folgt nichts: g kann außerhalb des Bildes von f Werte doppelt annehmen.",
+    "id": "7eee5318-dcfe-42d7-9b26-f8143adabf11",
+    "lastAsked": 0,
+    "position": 2,
+    "question": "Seien f: A → B und g: B → C Abbildungen und g ∘ f injektiv. Was folgt daraus sicher?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "A ∧ ¬B",
+      "¬B ⇒ ¬A",
+      "¬A ⇒ ¬B",
+      "B ⇒ A",
+      "¬A ∧ B"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      1
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Das ist die Kontraposition: Ist B falsch, kann A nicht wahr sein. B ⇒ A (die Umkehrung) und ¬A ⇒ ¬B sind dagegen nicht gleichwertig zu A ⇒ B.",
+    "id": "46296aa4-f677-4d5f-888c-ccf642f48101",
+    "lastAsked": 0,
+    "position": 3,
+    "question": "Welche Aussage ist äquivalent zu A ⇒ B?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "∃ x ∃ y: ¬P(x, y)",
+      "∃ y ∀ x: ¬P(x, y)",
+      "∃ x ∀ y: ¬P(x, y)",
+      "∀ x ∀ y: ¬P(x, y)",
+      "∀ x ∃ y: ¬P(x, y)"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      2
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Beim Negieren wird jeder Quantor umgedreht (∀ wird ∃ und umgekehrt), die Reihenfolge bleibt erhalten, und die Aussage P wird verneint.",
+    "id": "10fbb666-76c6-49b8-a6be-a9af5466c142",
+    "lastAsked": 0,
+    "position": 4,
+    "question": "Wie lautet die Negation von ∀ x ∃ y: P(x, y)?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "¬A ∧ ¬B",
+      "A ∧ ¬B",
+      "¬A ∨ ¬B",
+      "¬A ∨ B",
+      "A ∨ B"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      2
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Nach den Regeln von De Morgan ist „nicht beide“ dasselbe wie „mindestens eine ist falsch“, also ¬A ∨ ¬B.",
+    "id": "36ceaf4e-9f2b-4938-8236-687668f656e5",
+    "lastAsked": 0,
+    "position": 5,
+    "question": "Welche Aussage ist äquivalent zu ¬(A ∧ B)?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "(n(n+1)/2)²",
+      "n(n+1)(2n+1)/3",
+      "n(n+1)(2n+1)/6",
+      "n²(n+1)/2",
+      "n(n+1)/2"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      2
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Die Formel lässt sich per vollständiger Induktion beweisen; zur Probe: n = 2 ergibt 2·3·5/6 = 5 = 1 + 4. n(n+1)/2 ist die Summe 1 + … + n, ihr Quadrat die Summe der Kuben.",
+    "id": "58f0bcb7-b1f9-462a-8613-e3886a37104c",
+    "lastAsked": 0,
+    "position": 6,
+    "question": "Welche Formel gilt für 1² + 2² + … + n²?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "2n",
+      "2ⁿ",
+      "n²",
+      "n!",
+      "n · 2ⁿ⁻¹"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      1
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Nach dem binomischen Lehrsatz ist das (1 + 1)ⁿ = 2ⁿ. Anschaulich zählt die Summe alle Teilmengen einer n-elementigen Menge.",
+    "id": "681253ad-3122-4325-b0ed-246bf9030ebf",
+    "lastAsked": 0,
+    "position": 7,
+    "question": "Welchen Wert hat die Summe der Binomialkoeffizienten (n über 0) + (n über 1) + … + (n über n)?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "(1 + x)ⁿ ≥ 1 + xⁿ",
+      "(1 + x)ⁿ = 1 + n·x",
+      "(1 + x)ⁿ ≥ 1 + n·x",
+      "(1 + x)ⁿ ≤ 1 + n·x",
+      "(1 + x)ⁿ ≥ n + x"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      2
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Die Ungleichung (1 + x)ⁿ ≥ 1 + n·x wird per Induktion bewiesen; dabei braucht man 1 + x > 0. Gleichheit gilt im Allgemeinen nicht, z. B. (1 + 1)² = 4 > 3.",
+    "id": "29b4437e-1d21-4847-b7c4-f27a510b70d2",
+    "lastAsked": 0,
+    "position": 8,
+    "question": "Wie lautet die Bernoullische Ungleichung für x > −1 und n ∈ ℕ?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "Sie hat das Maximum 0,999…",
+      "Sie ist kompakt.",
+      "Sie ist nach oben beschränkt, hat aber kein Maximum.",
+      "Sie hat das Maximum 1.",
+      "Sie ist nicht nach oben beschränkt."
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      2
+    ],
+    "difficultyLevel": 0,
+    "explanation": "1 ist obere Schranke (sogar die kleinste), liegt aber nicht in D, also ist 1 kein Maximum. Zu jedem x ∈ D liegt (x + 1)/2 noch in D und ist größer. Außerdem ist 0,999… = 1.",
+    "id": "3f59297f-9a63-4896-84b2-d256d04218a8",
+    "lastAsked": 0,
+    "position": 9,
+    "question": "Was gilt für die Menge D = (0, 1) ⊂ ℝ?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "ℝ",
+      "ℚ",
+      "die Menge der geraden natürlichen Zahlen",
+      "ℕ",
+      "ℤ"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      0
+    ],
+    "difficultyLevel": 0,
+    "explanation": "ℕ, ℤ, ℚ und die geraden Zahlen lassen sich alle durchnummerieren. ℝ dagegen ist überabzählbar (Cantors Diagonalargument).",
+    "id": "23e2f38d-1e49-440d-9e8a-d1fcca9e9288",
+    "lastAsked": 0,
+    "position": 10,
+    "question": "Welche dieser Mengen ist nicht abzählbar?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "i",
+      "10i",
+      "−i",
+      "−1",
+      "1"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      3
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Wegen i⁴ = 1 ist i¹⁰ = i⁸ · i² = 1 · (−1) = −1.",
+    "id": "98b19456-6582-464d-ba4d-a28143db8be5",
+    "lastAsked": 0,
+    "position": 11,
+    "question": "Was ist i¹⁰?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "−1/2 + (√3/2)·i",
+      "−i",
+      "−1",
+      "i",
+      "1/2 + (√3/2)·i"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      0
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Die Lösungen von z³ = 1 haben Betrag 1 und die Winkel 0°, 120° und 240°. −1/2 + (√3/2)·i hat den Winkel 120°. 1/2 + (√3/2)·i hat 60°, ihre dritte Potenz ist −1.",
+    "id": "2dc91234-7b6f-4909-a2da-1ab8f152ac38",
+    "lastAsked": 0,
+    "position": 12,
+    "question": "Welche Zahl ist eine Lösung von z³ = 1 in ℂ?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "Die Beträge werden multipliziert, die Winkel addiert.",
+      "Beträge und Winkel werden addiert.",
+      "Die Winkel bleiben unverändert.",
+      "Die Beträge werden addiert, die Winkel multipliziert.",
+      "Beträge und Winkel werden multipliziert."
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      0
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Aus r·e^(iφ) · s·e^(iψ) = r·s · e^(i(φ+ψ)) folgt: Die Beträge werden multipliziert, die Winkel addiert.",
+    "id": "0977f484-be09-442d-a0ca-501ac653e9e6",
+    "lastAsked": 0,
+    "position": 13,
+    "question": "Was passiert beim Multiplizieren zweier komplexer Zahlen in Polarform?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "Jedes nicht konstante Polynom mit Koeffizienten in ℂ hat eine Nullstelle in ℂ.",
+      "Jedes nicht konstante Polynom mit reellen Koeffizienten hat eine reelle Nullstelle.",
+      "Jedes Polynom vom Grad n hat genau n verschiedene Nullstellen.",
+      "Jedes Polynom mit ganzzahligen Koeffizienten hat eine rationale Nullstelle.",
+      "Jedes Polynom, auch ein konstantes, hat eine Nullstelle in ℂ."
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      0
+    ],
+    "difficultyLevel": 0,
+    "explanation": "In ℂ hat jedes nicht konstante Polynom eine Nullstelle. In ℝ gilt das nicht (x² + 1), und Nullstellen können mehrfach sein, z. B. hat x² nur die Nullstelle 0.",
+    "id": "f39baa24-a4b0-4786-9041-1204ab66b25f",
+    "lastAsked": 0,
+    "position": 14,
+    "question": "Was besagt der Fundamentalsatz der Algebra?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "0",
+      "−1",
+      "i",
+      "1",
+      "−i"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      1
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Nach der Eulerschen Formel ist e^(iπ) = cos π + i·sin π = −1 + 0·i = −1.",
+    "id": "ac64b89d-6a11-4182-be34-d2f0680e6c9c",
+    "lastAsked": 0,
+    "position": 15,
+    "question": "Welchen Wert hat e^(iπ)?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "∃ ε > 0 ∃ N ∈ ℕ ∀ n ≥ N: |aₙ − a| < ε",
+      "∀ ε > 0 ∃ N ∈ ℕ ∀ n ≥ N: |aₙ − a| < ε",
+      "∀ ε > 0 ∀ N ∈ ℕ ∃ n ≥ N: |aₙ − a| < ε",
+      "∀ ε > 0 ∃ N ∈ ℕ ∀ n ≥ N: |aₙ₊₁ − aₙ| < ε",
+      "∀ ε > 0 ∃ N ∈ ℕ ∃ n ≥ N: |aₙ − a| < ε"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      1
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Für jede noch so kleine Toleranz ε liegen ab einem Index N alle Folgenglieder näher als ε an a. Dass nur unendlich viele Glieder nahe bei a liegen (∀ N ∃ n), reicht nicht.",
+    "id": "57fcad8e-f6dd-46b0-aa44-9c1b9cc0da01",
+    "lastAsked": 0,
+    "position": 16,
+    "question": "Wie lautet die Definition von „die Folge (aₙ) konvergiert gegen a“?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "∀ ε > 0 ∀ N ∃ m, n > N: |aₙ − aₘ| < ε",
+      "∀ ε > 0 ∃ N ∀ n > N: |aₙ₊₁ − aₙ| < ε",
+      "∃ ε > 0 ∀ N ∃ m, n > N: |aₙ − aₘ| ≥ ε",
+      "∃ C > 0 ∀ n: |aₙ| ≤ C",
+      "∀ ε > 0 ∃ N ∀ m, n > N: |aₙ − aₘ| < ε"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      4
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Ab einem Index liegen beliebige zwei Glieder beliebig nah beieinander. Kleine Abstände nur zwischen Nachbargliedern reichen nicht: Bei den Partialsummen der harmonischen Reihe gehen sie gegen 0, trotzdem divergiert die Folge.",
+    "id": "3174d67e-85cb-4ee7-83ac-7d767ccb77e4",
+    "lastAsked": 0,
+    "position": 17,
+    "question": "Wann heißt (aₙ) eine Cauchy-Folge?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "Jede beschränkte Folge konvergiert.",
+      "Jede monotone Folge konvergiert.",
+      "Jede Nullfolge ist monoton fallend.",
+      "Jede monotone und beschränkte Folge konvergiert.",
+      "Jede konvergente Folge ist monoton."
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      3
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Das ist das Monotoniekriterium, es beruht auf der Vollständigkeit von ℝ. (−1)ⁿ ist beschränkt, aber divergent; (n) ist monoton, aber divergent; (−1)ⁿ/n ist eine Nullfolge, aber nicht monoton.",
+    "id": "a7bc6740-0256-45d5-8601-6fccbb530183",
+    "lastAsked": 0,
+    "position": 18,
+    "question": "Welche Aussage über reelle Folgen ist wahr?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "1",
+      "e",
+      "∞",
+      "0",
+      "2"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      1
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Der Grenzwert ist die Eulersche Zahl e ≈ 2,718. Der Fehlschluss „1 + 1/n → 1, also 1ⁿ → 1“ ist falsch, weil der Exponent gleichzeitig wächst.",
+    "id": "0ee994ad-83e0-41d1-a312-88749948735f",
+    "lastAsked": 0,
+    "position": 19,
+    "question": "Was ist lim (1 + 1/n)ⁿ für n → ∞?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "∞",
+      "1",
+      "e³",
+      "e",
+      "3e"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      2
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Es ist ((n + 3)/n)ⁿ = (1 + 3/n)ⁿ, und allgemein gilt (1 + x/n)ⁿ → e^x, hier also e³.",
+    "id": "2f183609-198f-4d58-8729-64adda64902f",
+    "lastAsked": 0,
+    "position": 20,
+    "question": "Was ist lim ((n + 3)/n)ⁿ für n → ∞?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "3",
+      "1",
+      "−3/5",
+      "3/2",
+      "0"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      3
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Kürzen durch n² ergibt (3 + 1/n)/(2 − 5/n²) → 3/2. Entscheidend sind die höchsten Potenzen in Zähler und Nenner.",
+    "id": "83f925e0-40e8-46d4-aa8c-9b95d315fd2d",
+    "lastAsked": 0,
+    "position": 21,
+    "question": "Was ist lim (3n² + n)/(2n² − 5) für n → ∞?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "3/2",
+      "2",
+      "Sie divergiert.",
+      "2/3",
+      "3"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      4
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Für |q| < 1 gilt Σ qⁿ (ab n = 0) = 1/(1 − q), hier 1/(1 − 2/3) = 3. Beginnt die Summe bei n = 1, wäre der Wert 2.",
+    "id": "23d4b00b-90aa-4563-87d2-3fc625fcbb70",
+    "lastAsked": 0,
+    "position": 22,
+    "question": "Welchen Wert hat die Reihe Σ (2/3)ⁿ von n = 0 bis ∞?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "1/2",
+      "π²/6",
+      "1",
+      "Sie divergiert.",
+      "2"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      2
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Wegen 1/(k(k+1)) = 1/k − 1/(k+1) ist die n-te Partialsumme eine Teleskopsumme mit Wert 1 − 1/(n+1), und diese geht gegen 1.",
+    "id": "a2db3976-7657-4c99-9c1b-faf34a87ce2a",
+    "lastAsked": 0,
+    "position": 23,
+    "question": "Welchen Wert hat Σ 1/(k(k+1)) von k = 1 bis ∞?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "Sie konvergiert gegen ln 2.",
+      "Sie konvergiert gegen e.",
+      "Sie konvergiert nach dem Quotientenkriterium.",
+      "Sie konvergiert, weil 1/n → 0.",
+      "Sie divergiert, obwohl 1/n → 0."
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      4
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Fasst man die Glieder in Blöcke 1/3 + 1/4, 1/5 + … + 1/8 usw. zusammen, ist jeder Block mindestens 1/2, also wachsen die Partialsummen unbeschränkt. Das Quotientenkriterium liefert hier q = 1 und damit keine Aussage.",
+    "id": "5d562d55-ab55-466c-9404-b8cd59ddd6cb",
+    "lastAsked": 0,
+    "position": 24,
+    "question": "Was gilt für die harmonische Reihe Σ 1/n?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "hinreichend, aber nicht notwendig.",
+      "weder notwendig noch hinreichend.",
+      "notwendig und hinreichend.",
+      "notwendig, aber nicht hinreichend.",
+      "nur bei alternierenden Reihen notwendig."
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      3
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Konvergiert Σ aₙ, so ist aₙ = sₙ − sₙ₋₁ → 0. Die Umkehrung gilt nicht, wie die harmonische Reihe Σ 1/n zeigt.",
+    "id": "00e4fe9b-e469-4f7a-894a-72e95c2a263b",
+    "lastAsked": 0,
+    "position": 25,
+    "question": "Die Bedingung aₙ → 0 ist für die Konvergenz von Σ aₙ …",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "Die Reihe divergiert.",
+      "Die Reihe hat den Wert 1.",
+      "Die Reihe konvergiert, aber nicht absolut.",
+      "Nichts: Die Reihe kann konvergieren oder divergieren.",
+      "Die Reihe konvergiert absolut."
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      3
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Bei q = 1 versagt das Quotientenkriterium: Σ 1/n divergiert, Σ 1/n² konvergiert, und beide haben den Quotientengrenzwert 1.",
+    "id": "8f7ff2fc-a79e-4292-bae7-2883e4dd217b",
+    "lastAsked": 0,
+    "position": 26,
+    "question": "Für eine Reihe Σ aₙ gilt lim |aₙ₊₁/aₙ| = 1. Was folgt daraus?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "Sie konvergiert absolut.",
+      "Sie divergiert.",
+      "Sie konvergiert gegen 0.",
+      "Sie konvergiert, aber nicht absolut.",
+      "Sie divergiert bestimmt gegen ∞."
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      3
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Nach dem Leibniz-Kriterium konvergiert sie (der Wert ist ln 2). Die Reihe der Beträge ist die harmonische Reihe und divergiert, also ist die Konvergenz nicht absolut.",
+    "id": "a1bfbf80-ad80-4b65-9544-7072a87866c5",
+    "lastAsked": 0,
+    "position": 27,
+    "question": "Was gilt für die Reihe 1 − 1/2 + 1/3 − 1/4 + …?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "(aₙ) ist konvergent.",
+      "(aₙ) ist monoton wachsend und unbeschränkt.",
+      "(aₙ) ist monoton fallend mit lim aₙ = 0.",
+      "(aₙ) ist beschränkt.",
+      "(aₙ) ist monoton fallend und positiv."
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      2
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Leibniz verlangt eine monoton fallende Nullfolge. Ohne lim aₙ = 0 divergiert die Reihe, z. B. bei aₙ = 1 + 1/n.",
+    "id": "cf4e6858-02c5-46da-9b80-98396b72d2fa",
+    "lastAsked": 0,
+    "position": 28,
+    "question": "Welche Voraussetzung an (aₙ) verlangt das Leibniz-Kriterium für Σ (−1)ⁿ aₙ?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "Jede absolut konvergente Reihe konvergiert.",
+      "Umordnen ändert den Wert einer absolut konvergenten Reihe.",
+      "Aus aₙ → 0 folgt absolute Konvergenz.",
+      "Jede konvergente Reihe ist absolut konvergent.",
+      "Σ |aₙ| konvergiert genau dann, wenn Σ aₙ konvergiert."
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      0
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Aus der Konvergenz von Σ |aₙ| folgt mit der Dreiecksungleichung und dem Cauchy-Kriterium die Konvergenz von Σ aₙ. Umgekehrt gilt das nicht: 1 − 1/2 + 1/3 − … konvergiert, aber nicht absolut.",
+    "id": "64abb0e5-21bc-4fdd-8433-09f50fdf6dd5",
+    "lastAsked": 0,
+    "position": 29,
+    "question": "Welche Aussage über absolute Konvergenz ist richtig?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "∀ ε > 0 ∃ δ > 0 ∀ x ∈ D: |x − x₀| < δ ⇒ |f(x) − f(x₀)| < ε",
+      "∀ δ > 0 ∃ ε > 0 ∀ x ∈ D: |x − x₀| < δ ⇒ |f(x) − f(x₀)| < ε",
+      "∀ ε > 0 ∃ δ > 0 ∀ x ∈ D: |f(x) − f(x₀)| < ε ⇒ |x − x₀| < δ",
+      "∃ ε > 0 ∀ δ > 0 ∃ x ∈ D: |x − x₀| < δ ∧ |f(x) − f(x₀)| ≥ ε",
+      "∀ ε > 0 ∃ δ > 0 ∃ x ∈ D: |x − x₀| < δ ∧ |f(x) − f(x₀)| < ε"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      0
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Das ist das ε-δ-Kriterium: Zu jeder Toleranz ε für die Funktionswerte gibt es einen Abstand δ, innerhalb dessen alle x die Toleranz einhalten. Die Negation „∃ ε > 0 ∀ δ > 0 ∃ x ∈ D: |x − x₀| < δ ∧ |f(x) − f(x₀)| ≥ ε“ beschreibt dagegen Unstetigkeit.",
+    "id": "334603fa-0a67-4ed5-b111-e11b2fa188b7",
+    "lastAsked": 0,
+    "position": 30,
+    "question": "Welche Aussage ist äquivalent dazu, dass f: D → ℝ im Punkt x₀ ∈ D stetig ist?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "Es gibt genau ein p ∈ (a, b) mit f(p) = 0.",
+      "Es gibt ein p ∈ (a, b) mit f(p) = 0.",
+      "Es gibt ein p ∈ (a, b) mit f′(p) = 0.",
+      "f ist streng monoton wachsend.",
+      "f hat auf [a, b] kein Maximum."
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      1
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Das ist der Zwischenwertsatz. Er sichert eine Nullstelle, aber nicht ihre Eindeutigkeit, denn f darf mehrfach die Achse kreuzen. Differenzierbarkeit wird nicht vorausgesetzt.",
+    "id": "568852a9-d0cc-4dc1-904b-7a5fc0071350",
+    "lastAsked": 0,
+    "position": 31,
+    "question": "f: [a, b] → ℝ ist stetig mit f(a) < 0 < f(b). Was folgt?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "f: (0, 1) → ℝ, f(x) = x",
+      "f: [0, 1] → ℝ, f(x) = x(1 − x)",
+      "f: [−1, 1] → ℝ, f(x) = x²",
+      "f: [0, 2π] → ℝ, f(x) = sin x",
+      "f: [0, 1] → ℝ, f(x) = x"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      0
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Stetige Funktionen auf kompakten Intervallen [a, b] nehmen Maximum und Minimum an. Auf (0, 1) kommt f(x) = x der 1 beliebig nahe, erreicht sie aber nie.",
+    "id": "c6c8adce-01b0-4ac0-bed6-bd0f287cd112",
+    "lastAsked": 0,
+    "position": 32,
+    "question": "Welche Funktion nimmt auf ihrem Definitionsbereich kein Maximum an?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "[0, ∞)",
+      "[0, 1]",
+      "(0, 1]",
+      "ℚ ∩ [0, 1]",
+      "ℝ"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      1
+    ],
+    "difficultyLevel": 0,
+    "explanation": "In ℝ heißt kompakt: abgeschlossen und beschränkt. (0, 1] und ℚ ∩ [0, 1] sind nicht abgeschlossen, ℝ und [0, ∞) sind nicht beschränkt.",
+    "id": "7f5d4183-e0ce-4e37-bd1b-778bd04f36dd",
+    "lastAsked": 0,
+    "position": 33,
+    "question": "Welche Teilmenge von ℝ ist kompakt?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "Aus f′(x₀) = 0 folgt, dass f in x₀ ein lokales Extremum hat.",
+      "Jede stetige Funktion f: ℝ → ℝ ist beschränkt.",
+      "Jede differenzierbare Funktion ist stetig.",
+      "Jede stetige Funktion ist differenzierbar.",
+      "f(x) = |x| ist in 0 differenzierbar."
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      2
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Aus der Existenz des Differentialquotienten folgt f(x) → f(x₀). Die Umkehrung gilt nicht: |x| ist in 0 stetig, hat dort aber links Steigung −1 und rechts +1.",
+    "id": "4d570812-088c-4469-888b-3f6cfa20026a",
+    "lastAsked": 0,
+    "position": 34,
+    "question": "Welche Aussage über Stetigkeit und Differenzierbarkeit ist richtig?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "f hat dort ein lokales Minimum.",
+      "f hat dort ein lokales Maximum.",
+      "f ist dort nicht differenzierbar.",
+      "Es gilt f′′(0) > 0.",
+      "f hat dort kein lokales Extremum."
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      4
+    ],
+    "difficultyLevel": 0,
+    "explanation": "x³ ist streng monoton wachsend, nimmt also links von 0 kleinere und rechts größere Werte an. f′(x₀) = 0 ist nur notwendig, nicht hinreichend für ein Extremum; hier ist auch f′′(0) = 0.",
+    "id": "30237f4a-d283-46fc-9966-7bfe0165e1d7",
+    "lastAsked": 0,
+    "position": 35,
+    "question": "Für f(x) = x³ gilt f′(0) = 0. Was gilt in x₀ = 0?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "Es gibt x₀ ∈ (a, b) mit f′(x₀) = (b − a)/(f(b) − f(a)).",
+      "Es gibt x₀ ∈ (a, b) mit f′(x₀) = 0.",
+      "Für alle x₀ ∈ (a, b) gilt f′(x₀) = (f(b) − f(a))/(b − a).",
+      "Es gibt x₀ ∈ (a, b) mit f′(x₀) = f(b) − f(a).",
+      "Es gibt x₀ ∈ (a, b) mit f′(x₀) = (f(b) − f(a))/(b − a)."
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      4
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Irgendwo stimmt die Tangentensteigung mit der Sekantensteigung zwischen (a, f(a)) und (b, f(b)) überein. f′(x₀) = 0 ist nur der Sonderfall f(a) = f(b) (Satz von Rolle).",
+    "id": "8949d143-b310-448e-90ad-f349e8ecdb83",
+    "lastAsked": 0,
+    "position": 36,
+    "question": "Mittelwertsatz: f: [a, b] → ℝ ist stetig und auf (a, b) differenzierbar. Was gilt?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "2x · exp(x²)",
+      "exp(x²)",
+      "exp(2x)",
+      "2 · exp(2x)",
+      "x² · exp(x² − 1)"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      0
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Nach der Kettenregel ist die äußere Ableitung exp(x²) mit der inneren Ableitung 2x zu multiplizieren.",
+    "id": "171c3d96-efda-4c3c-a239-4f70e149e83a",
+    "lastAsked": 0,
+    "position": 37,
+    "question": "Was ist die Ableitung von exp(x²)?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "x^x · (ln x − 1)",
+      "x · x^(x−1)",
+      "x^x · ln x",
+      "x^(x−1) · ln x",
+      "x^x · (ln x + 1)"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      4
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Man schreibt x^x = exp(x · ln x) und leitet mit der Kettenregel ab: exp(x · ln x) · (ln x + 1). Die Potenzregel gilt nur für feste Exponenten, die Regel für a^x nur für feste Basen.",
+    "id": "f6ecf77f-3eeb-4c46-a680-53573b06971b",
+    "lastAsked": 0,
+    "position": 38,
+    "question": "Was ist die Ableitung von x^x (x > 0)?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "1/cos²(x)",
+      "1/(1 + x²)",
+      "−1/(1 + x²)",
+      "1 + x²",
+      "1/√(1 − x²)"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      1
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Mit y = arctan x und der Ableitung der Umkehrfunktion ist 1/tan′(y) = 1/(1 + tan² y) = 1/(1 + x²). 1/√(1 − x²) ist die Ableitung von arcsin, 1/cos²(x) die von tan.",
+    "id": "b81b5680-b646-42a6-bb89-3d946c5754db",
+    "lastAsked": 0,
+    "position": 39,
+    "question": "Was ist die Ableitung von arctan x?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "0",
+      "∞",
+      "Der Grenzwert existiert nicht.",
+      "1",
+      "π"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      3
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Der Ausdruck ist ein Differenzenquotient von sin in 0 und konvergiert gegen sin′(0) = cos 0 = 1; l'Hospital liefert dasselbe.",
+    "id": "0e01fbed-6ea5-42a6-aa94-bfe4166b2594",
+    "lastAsked": 0,
+    "position": 40,
+    "question": "Was ist lim sin(x)/x für x → 0?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "1",
+      "2/3",
+      "2",
+      "1/2",
+      "1/3"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      4
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Eine Stammfunktion ist x³/3, also ergibt sich 1/3 − 0 = 1/3.",
+    "id": "a4e6bbe5-a907-426e-97fb-60a1724aca4a",
+    "lastAsked": 0,
+    "position": 41,
+    "question": "Was ist ∫ von 0 bis 1 x² dx?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "2",
+      "0",
+      "π",
+      "−2",
+      "1"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      0
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Eine Stammfunktion ist −cos x, also (−cos π) − (−cos 0) = 1 + 1 = 2. Erst über eine volle Periode von 0 bis 2π ergibt sich 0.",
+    "id": "b1885dd7-35c1-49f6-823c-8fe1cf82ad85",
+    "lastAsked": 0,
+    "position": 42,
+    "question": "Was ist ∫ von 0 bis π sin(x) dx?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "F ist konstant.",
+      "F = f′",
+      "F′ = f′",
+      "F′(x) = f(x) − f(a)",
+      "F′ = f"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      4
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Das ist der Hauptsatz der Differential- und Integralrechnung: Die Integralfunktion einer stetigen Funktion ist differenzierbar und hat die Ableitung f, ist also eine Stammfunktion.",
+    "id": "06efefad-c2db-45b2-966f-a442b187497e",
+    "lastAsked": 0,
+    "position": 43,
+    "question": "Sei f: [a, b] → ℝ stetig und F(x) = ∫ von a bis x f(t) dt. Was gilt?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "1",
+      "e − 1",
+      "0",
+      "e",
+      "e/2"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      0
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Partielle Integration liefert die Stammfunktion x · e^x − e^x. Das ergibt (e − e) − (0 − 1) = 1.",
+    "id": "2ff031d4-1750-45cf-8c4f-7a10e9697cef",
+    "lastAsked": 0,
+    "position": 44,
+    "question": "Was ist ∫ von 0 bis 1 x · e^x dx?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "−sin(x²)",
+      "2 · sin(x²)",
+      "sin(2x)",
+      "sin(x²)",
+      "x² · sin(x²)"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      3
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Mit der Substitution u = x² (du = 2x dx) wird daraus ∫ cos(u) du = sin(u). Zur Probe: Die Ableitung von sin(x²) ist cos(x²) · 2x.",
+    "id": "c4a5fcbb-71c5-4b67-86a2-b6bc305202c0",
+    "lastAsked": 0,
+    "position": 45,
+    "question": "Was ist eine Stammfunktion von 2x · cos(x²)?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "Ja, f ist Riemann-integrierbar mit Integral 1.",
+      "Ja, f ist Riemann-integrierbar mit Integral 0.",
+      "Ja, f ist Riemann-integrierbar, weil f beschränkt ist.",
+      "Nein, f ist nicht Riemann-integrierbar (Oberintegral 1, Unterintegral 0).",
+      "Ja, f ist Riemann-integrierbar mit Integral 1/2."
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      3
+    ],
+    "difficultyLevel": 0,
+    "explanation": "In jedem Teilintervall liegen rationale und irrationale Zahlen. Darum ist jede Obersumme gleich 1 und jede Untersumme gleich 0, Ober- und Unterintegral sind verschieden. Beschränktheit allein reicht für Riemann-Integrierbarkeit nicht.",
+    "id": "6507dc11-692f-4648-8152-24845e8ab554",
+    "lastAsked": 0,
+    "position": 46,
+    "question": "Ist f: [0, 1] → ℝ mit f(x) = 1 für rationale und f(x) = 0 für irrationale x Riemann-integrierbar?",
+    "type": "SINGLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "Σ n/(n + 1) (n ≥ 1)",
+      "Σ (−1)ⁿ/n (n ≥ 1)",
+      "Σ 1/n (n ≥ 1)",
+      "Σ 1/n² (n ≥ 1)",
+      "Σ 1/2ⁿ (n ≥ 0)"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      1,
+      3,
+      4
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Σ 1/n² konvergiert (Exponent größer als 1), Σ (−1)ⁿ/n nach dem Leibniz-Kriterium, Σ 1/2ⁿ als geometrische Reihe mit q = 1/2. Σ 1/n divergiert, und bei Σ n/(n + 1) gehen die Glieder gegen 1 statt gegen 0.",
+    "id": "67f1b5a7-e8bf-435f-b982-f66488ef41b2",
+    "lastAsked": 0,
+    "position": 47,
+    "question": "Welche dieser Reihen konvergieren? (mehrere möglich)",
+    "type": "MULTIPLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "aₙ = 1/√n",
+      "aₙ = n/(n + 1)",
+      "aₙ = (−1)ⁿ/n",
+      "aₙ = (−1)ⁿ",
+      "aₙ = (1 + 1/n)ⁿ"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      0,
+      2
+    ],
+    "difficultyLevel": 0,
+    "explanation": "1/√n und |(−1)ⁿ/n| = 1/n gehen gegen 0. n/(n + 1) geht gegen 1, (1 + 1/n)ⁿ gegen e, und (−1)ⁿ springt zwischen −1 und 1 und konvergiert gar nicht.",
+    "id": "55a7b52b-ac9a-468a-a4fe-01d13c8bc17b",
+    "lastAsked": 0,
+    "position": 48,
+    "question": "Welche dieser Folgen sind Nullfolgen? (mehrere möglich)",
+    "type": "MULTIPLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "f(x) = |x|",
+      "f(x) = 1 für rationale x, f(x) = 0 für irrationale x",
+      "f(x) = 1/x für x ≠ 0, f(0) = 0",
+      "f(x) = ⌊x⌋ (Abrunden auf eine ganze Zahl)",
+      "f(x) = e^x · sin x"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      0,
+      4
+    ],
+    "difficultyLevel": 0,
+    "explanation": "|x| und Produkte stetiger Funktionen sind stetig. ⌊x⌋ springt an jeder ganzen Zahl, die Funktion mit rational/irrational ist nirgends stetig, und 1/x ist nahe 0 unbeschränkt, also in 0 unstetig.",
+    "id": "418301f9-7821-4649-bd8f-b8f72ab21c96",
+    "lastAsked": 0,
+    "position": 49,
+    "question": "Welche dieser Funktionen f: ℝ → ℝ sind auf ganz ℝ stetig? (mehrere möglich)",
+    "type": "MULTIPLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "f(x) = x · |x|",
+      "f(x) = x²",
+      "f(x) = |x|",
+      "f(x) = x² für x ≥ 0, f(x) = 0 für x < 0",
+      "f(x) = √|x|"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Bei x · |x| ist der Differenzenquotient |h| und geht gegen 0; bei x² und der stückweisen Funktion ist der Quotient höchstens |h| groß, also ist f′(0) = 0. |x| hat links und rechts verschiedene Steigungen, bei √|x| ist der Quotient √|h|/h betragsmäßig unbeschränkt.",
+    "id": "4629db1f-7963-4e7e-b023-3edef3dd6a91",
+    "lastAsked": 0,
+    "position": 50,
+    "question": "Welche dieser Funktionen sind in x₀ = 0 differenzierbar? (mehrere möglich)",
+    "type": "MULTIPLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "(cos x)′ = sin x",
+      "(sin x)′ = cos x",
+      "(e^(2x))′ = e^(2x)",
+      "(ln x)′ = 1/x für x > 0",
+      "(1/x)′ = −1/x² für x ≠ 0"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      1,
+      3,
+      4
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Richtig sind sin′ = cos, ln′(x) = 1/x und (1/x)′ = −1/x². Dagegen ist (cos x)′ = −sin x, und nach der Kettenregel gilt (e^(2x))′ = 2 · e^(2x).",
+    "id": "f63a4558-2d01-4880-a84a-d9d4f5f693aa",
+    "lastAsked": 0,
+    "position": 51,
+    "question": "Welche dieser Ableitungen sind richtig? (mehrere möglich)",
+    "type": "MULTIPLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "∫ von 0 bis 2π sin(x) dx",
+      "∫ von 0 bis π cos(x) dx",
+      "∫ von −1 bis 1 x³ dx",
+      "∫ von −1 bis 1 x² dx",
+      "∫ von 0 bis 1 e^x dx"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "difficultyLevel": 0,
+    "explanation": "x³ ist ungerade, die Flächen links und rechts von 0 heben sich auf. Für sin ergibt die Stammfunktion −cos den Wert −1 − (−1) = 0, für cos ergibt sin π − sin 0 = 0. Dagegen ist ∫ x² von −1 bis 1 = 2/3 und ∫ e^x von 0 bis 1 = e − 1.",
+    "id": "800da357-26eb-4c42-b53e-4b47f0102443",
+    "lastAsked": 0,
+    "position": 52,
+    "question": "Welche dieser Integrale haben den Wert 0? (mehrere möglich)",
+    "type": "MULTIPLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "Re(z) ≤ |z|",
+      "z² = |z|²",
+      "|z · w| = |z| · |w|",
+      "|z + w| = |z| + |w|",
+      "|z + w| ≤ |z| + |w|"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      0,
+      2,
+      4
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Der Betrag ist multiplikativ, der Realteil ist höchstens der Betrag, und es gilt die Dreiecksungleichung. Gleichheit in ihr gilt nicht immer (z = 1, w = −1). Für z = i ist z² = −1, aber |z|² = 1.",
+    "id": "251d11f1-78d7-44f0-bdee-e95fe495bc25",
+    "lastAsked": 0,
+    "position": 53,
+    "question": "Welche dieser Aussagen gelten für alle z, w ∈ ℂ? (mehrere möglich)",
+    "type": "MULTIPLE_CHOICE",
+    "wrongCount": 0
+  },
+  {
+    "answers": [
+      "f(x) = 1 für rationale x, f(x) = 0 für irrationale x",
+      "f(x) = sin x",
+      "f(x) = x²",
+      "f(x) = 1/x für x > 0, f(0) = 0",
+      "f(x) = 0 für x < 1/2, f(x) = 1 für x ≥ 1/2"
+    ],
+    "category": "Analysis",
+    "correctCount": 0,
+    "correctIndices": [
+      1,
+      2,
+      4
+    ],
+    "difficultyLevel": 0,
+    "explanation": "Stetige Funktionen und Treppenfunktionen sind Riemann-integrierbar. 1/x ist auf [0, 1] unbeschränkt und deshalb nicht Riemann-integrierbar. Bei der rational/irrational-Funktion ist das Oberintegral 1 und das Unterintegral 0.",
+    "id": "badec928-3bb4-4534-983b-88d3dcd9e2ac",
+    "lastAsked": 0,
+    "position": 54,
+    "question": "Welche dieser Funktionen auf [0, 1] sind Riemann-integrierbar? (mehrere möglich)",
+    "type": "MULTIPLE_CHOICE",
+    "wrongCount": 0
+  }
+]
