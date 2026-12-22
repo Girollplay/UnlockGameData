@@ -18,6 +18,11 @@ import sys
 MAX_FORMULA_LENGTH = 300
 MAX_DEPTH = 6
 MAX_FORMULAS_PER_TEXT = 20
+# --- Textlaengen (wie die Importgrenzen der App, in UTF-16-Einheiten wie Kotlin String.length) ---
+MAX_QUESTION_LENGTH = 1000
+MAX_ANSWER_LENGTH = 500
+MAX_EXPLANATION_LENGTH = 2000
+MAX_CATEGORY_LENGTH = 100
 
 # --- Unterstuetzte Befehle (ohne Backslash) ---
 # WICHTIG: Diese Liste ist mit MathSymbols.kt (symbols, functions, bigOps, doubleStruck)
@@ -51,10 +56,34 @@ TYPEN = ("SINGLE_CHOICE", "MULTIPLE_CHOICE")
 ALTTYPEN = ("FORMULA",)  # wird beim Import zu MULTIPLE_CHOICE
 
 
-def leer(ch):
-    """Leerraum wie in der App; Steuerzeichen aus \\t \\b \\f \\r \\n zaehlen nicht,
-    weil die App sie in Formeln zu Backslash-Befehlen repariert."""
-    return ch.isspace() and ch not in STEUERZEICHEN
+def laenge(text):
+    """Laenge in UTF-16-Einheiten, wie String.length in Kotlin."""
+    return len(text.encode("utf-16-le")) // 2
+
+
+def leer(text, idx):
+    """Leerraum an Position idx wie RichTextParser.isSpaceAt: Tab und U+000C nie
+    (meist kaputte JSON-Escapes wie \\theta), U+000A und U+000D nicht, wenn ein
+    ASCII-Buchstabe folgt (\\nu, \\rho)."""
+    c = text[idx]
+    if c in "\t\u000c":
+        return False
+    if c in "\n\r":
+        return not (idx + 1 < len(text) and ("a" <= text[idx + 1] <= "z" or "A" <= text[idx + 1] <= "Z"))
+    return c.isspace()
+
+
+def display_ende(text, von):
+    """Index des schliessenden $$ oder -1; \\x wird uebersprungen (wie findDisplayClose)."""
+    j, n = von, len(text)
+    while j < n:
+        if text[j] == "\\":
+            j += 2
+            continue
+        if text[j] == "$" and j + 1 < n and text[j + 1] == "$":
+            return j
+        j += 1
+    return -1
 
 
 def formeln_finden(text):
@@ -77,20 +106,20 @@ def formeln_finden(text):
             i += 1
             continue
         if text.startswith("$$", i):
-            ende = text.find("$$", i + 2)
-            if ende != -1 and text[i + 2:ende].strip():
+            ende = display_ende(text, i + 2)
+            if ende != -1 and any(not (ch.isspace() and ch not in "\t\u000c") for ch in text[i + 2:ende]):
                 formeln.append((text[i + 2:ende], True, text[i:ende + 2]))
                 i = ende + 2
                 continue
         j = i + 1
-        if j < n and not leer(text[j]) and text[j] != "$":
+        if j < n and not leer(text, j) and text[j] != "$":
             k = j
             ende = -1
             while k < n:
                 if text[k] == "\\" and k + 1 < n:
                     k += 2
                     continue
-                if text[k] == "$" and not leer(text[k - 1]) \
+                if text[k] == "$" and not leer(text, k - 1) \
                         and (k + 1 >= n or not text[k + 1].isdigit()):
                     ende = k
                     break
@@ -243,10 +272,19 @@ def quiz_pruefen(pfad):
             if len(set(ci)) != len(ci):
                 fund("correctIndices", "doppelte Indizes")
                 gueltig_ci = False
+        for feld, grenze, wert in (("category", MAX_CATEGORY_LENGTH, q.get("category")),
+                                   ("question", MAX_QUESTION_LENGTH, q.get("question"))):
+            if isinstance(wert, str) and laenge(wert) > grenze:
+                fund(feld, "Text zu lang (%d > %d Zeichen)" % (laenge(wert), grenze))
+        for ai, a in enumerate(ans):
+            if laenge(a) > MAX_ANSWER_LENGTH:
+                fund("answers[%d]" % ai, "Text zu lang (%d > %d Zeichen)" % (laenge(a), MAX_ANSWER_LENGTH))
         expl = q.get("explanation")
         if expl is not None and not isinstance(expl, str):
             fund("explanation", "muss Text sein (oder fehlen)")
             expl = None
+        if isinstance(expl, str) and laenge(expl) > MAX_EXPLANATION_LENGTH:
+            fund("explanation", "Text zu lang (%d > %d Zeichen)" % (laenge(expl), MAX_EXPLANATION_LENGTH))
 
         # type-Konsistenz
         typ = q.get("type")
